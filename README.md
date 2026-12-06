@@ -43,6 +43,32 @@ After the first activation:
 Changes to system settings, package lists, or Home Manager declarations require
 a rebuild. The tmux and Ghostty files are linked from the repository.
 
+## Updating Nix and Homebrew packages
+
+Packages declared in `home.nix` come from the pinned `nixpkgs` input. To update
+them, update only `nixpkgs`, rebuild the system, and commit the resulting lock
+file change:
+
+```sh
+cd ~/.dotfiles
+nix flake update nixpkgs
+./rebuild.sh
+git add flake.lock
+git commit -m "Update nixpkgs"
+```
+
+To update all flake inputs, including nix-darwin and Home Manager, use
+`nix flake update` instead. Review the resulting changes before rebuilding.
+
+Homebrew-managed formulae and casks are separate from Nix packages. Update
+them with Homebrew, then run a rebuild to reconcile the declarative lists:
+
+```sh
+brew update
+brew upgrade
+./rebuild.sh
+```
+
 ## Project dependencies
 
 Global command-line tools are declared in `home.nix`. Project-specific
