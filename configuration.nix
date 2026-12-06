@@ -94,6 +94,8 @@
       "transmission"
       "vlc"
       "wireshark-app"
+      "antigravity"
+      "paper"
     ];
   };
 }
