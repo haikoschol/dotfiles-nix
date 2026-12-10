@@ -65,8 +65,6 @@
     taps = [
     ];
 
-    # Keep the first migration non-destructive. Once the inventory is reviewed,
-    # cleanup can be changed to "zap" if strict Homebrew ownership is desired.
     onActivation = {
       cleanup = "zap";
       autoUpdate = true;
@@ -95,7 +93,7 @@
       "vlc"
       "wireshark-app"
       "antigravity"
-      "paper"
+      "paper-design"
     ];
   };
 }
