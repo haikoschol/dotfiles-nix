@@ -83,7 +83,6 @@
       "ghostty"
       "gitbutler"
       "keepassxc"
-      "openemu"
       "orbstack"
       "rectangle"
       "transmission"
