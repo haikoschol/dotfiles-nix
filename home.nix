@@ -20,7 +20,6 @@ in
     tmux
     pinentry-tty
     pinentry_mac
-    python314
     rtk
     rustup
     wget
