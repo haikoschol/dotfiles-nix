@@ -73,7 +73,6 @@
 
     brews = [
       "go"
-      "openssh"
       "mistral-vibe"
     ];
 

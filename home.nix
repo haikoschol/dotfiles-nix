@@ -28,6 +28,7 @@ in
     direnv
     nix-direnv
     devenvPackage
+    openssh
   ];
 
   fonts.fontconfig.enable = true;
