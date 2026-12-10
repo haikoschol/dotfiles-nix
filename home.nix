@@ -16,7 +16,7 @@ in
     fd
     gh
     gnupg
-    go
+    go_1_27
     jq
     nerd-fonts.sauce-code-pro
     nix-direnv
