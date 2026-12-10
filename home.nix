@@ -10,25 +10,25 @@ in
 
   home.packages = with pkgs; [
     bat
+    devenvPackage
+    direnv
+    eza
+    fd
     gh
     gnupg
-    ripgrep
-    fd
+    go
     jq
-    eza
-    tree
-    tmux
+    nerd-fonts.sauce-code-pro
+    nix-direnv
+    openssh
     pinentry-tty
     pinentry_mac
+    ripgrep
     rtk
     rustup
+    tmux
+    tree
     wget
-    nerd-fonts.sauce-code-pro
-    direnv
-    nix-direnv
-    devenvPackage
-    openssh
-    go
   ];
 
   fonts.fontconfig.enable = true;
