@@ -72,7 +72,6 @@
     };
 
     brews = [
-      "go"
     ];
 
     casks = [
