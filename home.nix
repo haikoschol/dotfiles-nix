@@ -1,4 +1,4 @@
-{ config, pkgs, user, devenvPackage, ... }:
+{ config, pkgs, user, devenvPackage, nixSearchPackage, ... }:
 
 let
   dotfiles = "${config.home.homeDirectory}/.dotfiles";
@@ -20,6 +20,7 @@ in
     jq
     nerd-fonts.sauce-code-pro
     nix-direnv
+    nixSearchPackage
     openssh
     pinentry-tty
     pinentry_mac

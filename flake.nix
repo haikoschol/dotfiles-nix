@@ -10,6 +10,8 @@
     home-manager.url = "github:nix-community/home-manager/release-26.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
     nix-homebrew.url = "github:zhaofengli/nix-homebrew";
+    nix-search-cli.url = "github:peterldowns/nix-search-cli";
+    nix-search-cli.inputs.nixpkgs.follows = "nixpkgs";
     determinate.url = "https://flakehub.com/f/DeterminateSystems/determinate/3";
   };
 
@@ -31,6 +33,7 @@
             home-manager.extraSpecialArgs = {
               inherit user;
               devenvPackage = nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.devenv;
+              nixSearchPackage = inputs.nix-search-cli.packages.${pkgs.stdenv.hostPlatform.system}.nix-search;
             };
             home-manager.users.${user} = import ./home.nix;
           })
