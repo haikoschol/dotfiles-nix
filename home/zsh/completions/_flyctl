@@ -1,0 +1,6 @@
+#compdef flyctl fly
+
+# direnv activates the profile after compinit has scanned fpath.
+[[ -n $DEVENV_PROFILE && -r $DEVENV_PROFILE/share/zsh/site-functions/_flyctl ]] || return 1
+source "$DEVENV_PROFILE/share/zsh/site-functions/_flyctl" || return 1
+_flyctl "$@"
