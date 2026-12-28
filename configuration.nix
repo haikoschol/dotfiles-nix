@@ -63,6 +63,7 @@
     inherit user;
 
     taps = [
+      "can1357/tap"
     ];
 
     onActivation = {
@@ -72,6 +73,7 @@
     };
 
     brews = [
+      "can1357/tap/omp"
     ];
 
     casks = [
