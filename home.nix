@@ -18,6 +18,7 @@ in
     gnupg
     go_1_27
     jq
+    neovim
     nerd-fonts.sauce-code-pro
     nix-direnv
     nixSearchPackage
