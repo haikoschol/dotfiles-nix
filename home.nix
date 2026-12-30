@@ -17,8 +17,8 @@ in
     gh
     gnupg
     go_1_27
+    gopls
     jq
-    neovim
     nerd-fonts.sauce-code-pro
     nix-direnv
     nixSearchPackage
@@ -36,7 +36,19 @@ in
   fonts.fontconfig.enable = true;
 
   home.sessionVariables = {
-    EDITOR = "vim";
+    EDITOR = "nvim";
+    VISUAL = "nvim";
+  };
+
+  programs.neovim = {
+    enable = true;
+    vimAlias = true;
+    viAlias = true;
+    defaultEditor = true;
+    # The linked config directory owns init.lua.
+    sideloadInitLua = true;
+    withPython3 = false;
+    withRuby = false;
   };
 
   programs.zsh = {
@@ -75,6 +87,9 @@ in
 
   # These links make the checked-in files the live configuration files. The
   # user-owned ~/.dotfiles symlink should point at this repository.
+  home.file.".config/nvim".source =
+    config.lib.file.mkOutOfStoreSymlink "${dotfiles}/home/.config/nvim";
+
   home.file.".tmux.conf".source =
     config.lib.file.mkOutOfStoreSymlink "${dotfiles}/home/.tmux.conf";
 
